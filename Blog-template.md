@@ -515,7 +515,32 @@ Never pick a GIF from memory or from the first search result. Before selecting a
 7. **Apply the match test.**
    The GIF must match the exact emotional or situational beat of the paragraph. If the GIF is funny but the paragraph is about a serious production incident, do not use it. If the GIF is cute but the moment is about frustration, do not use it. If you cannot explain why this GIF fits this exact moment in one sentence, reject it.
 
-## 4.4 GIF selection rules
+## 4.4 Search strategy: generic actions, not technical keywords
+
+**This is a critical rule for finding GIFs that actually work.**
+
+Do **not** search for blog-related technical keywords (e.g., "React hooks error", "TypeScript type mismatch", "Docker container crash", "API rate limit"). These searches return boring, on-the-nose results that kill the humour and feel like a documentation screenshot.
+
+Instead, search for **generic human (or animal) actions and emotions** that map to the situation in a humorous, relatable way. The GIF should capture the *feeling* of the moment, not the technical specifics.
+
+Examples of good search terms:
+
+- "cat typing" — for frantic coding, confusion, or not knowing what you're doing.
+- "cat hostage" — for being trapped by a bug, a deadline, or your own code.
+- "stressed cat" — for debugging at 2 AM, production incidents, or code review anxiety.
+- "deep breathe dog" — for trying to stay calm during a crisis or a frustrating error.
+- "cat staring at screen" — for blank confusion or disbelief.
+- "dog waiting patiently" — for waiting on a build, a deploy, or a teammate.
+- "cat knocking things over" — for accidentally breaking production or deleting the wrong file.
+- "confused dog tilting head" — for reading someone else's code or a cryptic error message.
+- "cat screaming" — for an unexpected failure or a sudden realization.
+- "tired cat" — for burnout, long debugging sessions, or code that refuses to work.
+
+The goal is to find a GIF that makes the reader laugh because it captures the *emotional reality* of the moment, not because it literally depicts the technical problem.
+
+**If a technical keyword search returns something genuinely funny and contextually perfect, you may use it. But the default should be generic action/emotion searches.**
+
+## 4.5 GIF selection rules
 
 - Use GIFs sparingly. A few memorable GIFs beat a page full of reaction images.
 - Do not put a GIF after every section.
@@ -526,7 +551,7 @@ Never pick a GIF from memory or from the first search result. Before selecting a
 - If no verified GIF matches the moment, omit the GIF. A missing GIF is better than a forced GIF.
 - **Never select a GIF because it is "AI-chosen" or superficially funny.** Select it because the **usage context matches the story's emotion**.
 
-## 4.5 Preferred GIF placements
+## 4.6 Preferred GIF placements
 
 Use GIFs at moments such as:
 
@@ -546,7 +571,7 @@ Do not use a GIF:
 - As the article's only visual personality.
 - Immediately after a static image. Give the reader visual breathing room.
 
-## 4.6 GIF quantity and placement
+## 4.7 GIF quantity and placement
 
 GIFs are seasoning, not the meal.
 
@@ -556,7 +581,7 @@ Guideline:
 - **Place the GIF after the emotional peak**, not before it. Let the text land, then release with the GIF.
 - **A 1,500-word article rarely needs more than two GIFs.** If every section has a GIF, none of them feel special.
 
-## 4.7 GIF embedding and accessibility (non-negotiable)
+## 4.8 GIF embedding and accessibility (non-negotiable)
 
 When recommending or embedding a GIF:
 
@@ -567,7 +592,7 @@ When recommending or embedding a GIF:
 - Keep GIFs **short, loopable, and readable at small sizes**.
 - Do not autoplay with sound. Do not use GIFs that flash rapidly.
 
-## 4.8 GIF output format
+## 4.9 GIF output format
 
 For every GIF or reactive meme, provide a **GIF context card**:
 
@@ -631,7 +656,7 @@ These are production assets, not part of the published prose. Mark them clearly.
 
 ## D. GIF picks with verified context
 
-For each GIF, use the full GIF context card format from Section 4.8.
+For each GIF, use the full GIF context card format from Section 4.9.
 
 If no GIF passes the match test, say so and omit it.
 
@@ -699,6 +724,7 @@ Before delivery, verify every item.
 - [ ] Embedding includes accessibility text.
 - [ ] GIF quantity is restrained.
 - [ ] Cat GIFs, doodle love, and anime references are used only when the scene genuinely matches.
+- [ ] Search terms were generic action/emotion based, not technical keywords (unless a technical search returned something genuinely perfect).
 - [ ] Would the article be better with the GIF removed? If yes, remove it.
 
 ### Mermaid
@@ -722,4 +748,4 @@ The final blog should feel like:
 
 # PART 8 — FINAL RULE
 
-Write less. Express more. Show, don't over-explain. Research before you meme. Match the GIF to the moment, not to the keyword. Make technical storytelling genuinely fun — and make every meme and GIF earn its moment.
+Write less. Express more. Show, don't over-explain. Research before you meme. Match the GIF to the moment, not to the keyword — search for the feeling, not the technical term. Make technical storytelling genuinely fun — and make every meme and GIF earn its moment.
