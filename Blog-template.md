@@ -1,7 +1,3 @@
-Here is the merged skill prompt. It consolidates both guides into a single system, keeps emoji use open and creative, and adds a dedicated layer for real-time meme/GIF curation with context verification, trend research, and alignment to your pastel developer-journal identity. The GIF example you shared is treated as one valid reference point, not a fixed rule.
-
----
-
 # MASTER SKILL PROMPT — THE UNFILTERED BUILDER: WRITING, VISUALS & REACTIVE MEME CURATION
 
 ## 0. CORE IDENTITY
