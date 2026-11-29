@@ -2,15 +2,6 @@
 
 **Sharpened, markdown-native, GIFs on a leash.**
 
-> **One assumption to flag:** you said *"sharpen the title and opening line to this idea"* but the idea wasn't in the file. I've anchored the running example to the **"AI approves my PRs"** story (it pairs with the approval meme you're keeping) and written §1.8 as a reusable sharpener. Swap in your real idea and the pattern holds.
-
-**What changed in v2**
-
-- **~20% shorter** — repeated rules collapsed, no sections removed.
-- **Cover + approval meme kept** as the fixed visual spine for personal technical stories.
-- **GIF cards are now conditional** — no card unless a beat genuinely needs a reaction.
-- **Markdown-first**: front matter, alt text, fenced blocks, tables, bold-lead scanning, **callbacks**.
-
 ---
 
 ## 0. CORE IDENTITY
